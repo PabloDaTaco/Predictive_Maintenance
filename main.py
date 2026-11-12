@@ -238,3 +238,111 @@ plt.legend(
 
 plt.tight_layout()
 plt.show()
+
+
+# ==========================================
+# RANDOM FOREST FEATURE IMPORTANCE
+# ==========================================
+
+# Get the importance of each input feature
+importance = rf_model.feature_importances_
+
+# Create a table with feature names and importance scores
+feature_importance = pd.DataFrame({
+    "Feature": X.columns,
+    "Importance": importance
+})
+
+# Sort from most important to least important
+feature_importance = feature_importance.sort_values(
+    by="Importance",
+    ascending=False
+)
+
+print("\nRANDOM FOREST FEATURE IMPORTANCE")
+print(feature_importance)
+
+# Plot feature importance
+plt.figure(figsize=(10, 6))
+
+sns.barplot(
+    data=feature_importance,
+    x="Importance",
+    y="Feature"
+)
+
+plt.title("Random Forest Feature Importance")
+plt.xlabel("Importance Score")
+plt.ylabel("Machine Operating Features")
+
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================
+# RANDOM FOREST PREDICTION THRESHOLDS
+# ==========================================
+
+from sklearn.metrics import precision_score, recall_score, f1_score
+
+# Get the predicted probability of machine failure
+rf_probabilities = rf_model.predict_proba(X_test)[:, 1]
+
+# Try different prediction thresholds
+thresholds = [0.30, 0.40, 0.50, 0.60, 0.70]
+
+print("\nRANDOM FOREST THRESHOLD COMPARISON")
+
+for threshold in thresholds:
+
+    # Convert probabilities into predictions
+    predictions = (rf_probabilities >= threshold).astype(int)
+
+    # Calculate evaluation metrics
+    precision = precision_score(y_test, predictions, zero_division=0)
+    recall = recall_score(y_test, predictions, zero_division=0)
+    f1 = f1_score(y_test, predictions, zero_division=0)
+
+    # Count false positives
+    tn, fp, fn, tp = confusion_matrix(
+        y_test, predictions
+    ).ravel()
+
+    print(f"\nThreshold: {threshold}")
+    print(f"Precision: {precision:.3f}")
+    print(f"Recall: {recall:.3f}")
+    print(f"F1 Score: {f1:.3f}")
+    print(f"False Positives: {fp}")
+    print(f"False Negatives: {fn}")
+
+
+    # ==========================================
+# RANDOM FOREST THRESHOLD ANALYSIS GRAPH
+# ==========================================
+
+# Thresholds tested
+thresholds = [0.30, 0.40, 0.50, 0.60, 0.70]
+
+# Results from threshold experiment
+precision_scores = [0.160, 0.204, 0.257, 0.427, 0.537]
+recall_scores = [0.956, 0.941, 0.912, 0.824, 0.750]
+f1_scores = [0.274, 0.336, 0.401, 0.563, 0.626]
+
+# Create graph
+plt.figure(figsize=(10, 6))
+
+plt.plot(thresholds, precision_scores, marker="o", linewidth=2, label="Precision")
+plt.plot(thresholds, recall_scores, marker="s", linewidth=2, label="Recall")
+plt.plot(thresholds, f1_scores, marker="^", linewidth=2, label="F1 Score")
+
+# Labels and formatting
+plt.title("Random Forest Prediction Threshold Analysis")
+plt.xlabel("Prediction Threshold")
+plt.ylabel("Score")
+plt.xticks(thresholds)
+plt.ylim(0, 1.05)
+plt.grid(True, linestyle="--", alpha=0.4)
+plt.legend()
+
+plt.tight_layout()
+plt.show()
