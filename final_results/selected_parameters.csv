@@ -1,0 +1,3 @@
+Model,Best max_depth,Mean CV F1,Final threshold
+Decision Tree,None,0.6294803706486028,0.5
+Random Forest,15,0.6615876568815591,0.45
