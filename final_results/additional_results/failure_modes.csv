@@ -1,0 +1,109 @@
+Model,Failure mode,Actual failures,Detected,Missed,Recall
+Logistic Regression,TWF,10,4,6,0.4
+Logistic Regression,HDF,29,24,5,0.8275862068965517
+Logistic Regression,PWF,13,13,0,1.0
+Logistic Regression,OSF,16,16,0,1.0
+Logistic Regression,RNF,0,0,0,
+Logistic Regression,Stochastic only,9,3,6,0.3333333333333333
+Logistic Regression,Mechanical modes,57,52,5,0.9122807017543859
+Logistic Regression,Multiple flags,2,2,0,1.0
+Logistic Regression,No recorded mode,2,1,1,0.5
+Decision Tree (original),TWF,10,3,7,0.3
+Decision Tree (original),HDF,29,29,0,1.0
+Decision Tree (original),PWF,13,13,0,1.0
+Decision Tree (original),OSF,16,16,0,1.0
+Decision Tree (original),RNF,0,0,0,
+Decision Tree (original),Stochastic only,9,2,7,0.2222222222222222
+Decision Tree (original),Mechanical modes,57,57,0,1.0
+Decision Tree (original),Multiple flags,2,2,0,1.0
+Decision Tree (original),No recorded mode,2,1,1,0.5
+Random Forest (original),TWF,10,6,4,0.6
+Random Forest (original),HDF,29,29,0,1.0
+Random Forest (original),PWF,13,12,1,0.9230769230769231
+Random Forest (original),OSF,16,16,0,1.0
+Random Forest (original),RNF,0,0,0,
+Random Forest (original),Stochastic only,9,5,4,0.5555555555555556
+Random Forest (original),Mechanical modes,57,56,1,0.9824561403508771
+Random Forest (original),Multiple flags,2,2,0,1.0
+Random Forest (original),No recorded mode,2,1,1,0.5
+Decision Tree (tuned),TWF,10,1,9,0.1
+Decision Tree (tuned),HDF,29,22,7,0.7586206896551724
+Decision Tree (tuned),PWF,13,10,3,0.7692307692307693
+Decision Tree (tuned),OSF,16,10,6,0.625
+Decision Tree (tuned),RNF,0,0,0,
+Decision Tree (tuned),Stochastic only,9,0,9,0.0
+Decision Tree (tuned),Mechanical modes,57,41,16,0.7192982456140351
+Decision Tree (tuned),Multiple flags,2,2,0,1.0
+Decision Tree (tuned),No recorded mode,2,0,2,0.0
+Random Forest (tuned depth),TWF,10,1,9,0.1
+Random Forest (tuned depth),HDF,29,23,6,0.7931034482758621
+Random Forest (tuned depth),PWF,13,10,3,0.7692307692307693
+Random Forest (tuned depth),OSF,16,13,3,0.8125
+Random Forest (tuned depth),RNF,0,0,0,
+Random Forest (tuned depth),Stochastic only,9,0,9,0.0
+Random Forest (tuned depth),Mechanical modes,57,45,12,0.7894736842105263
+Random Forest (tuned depth),Multiple flags,2,2,0,1.0
+Random Forest (tuned depth),No recorded mode,2,0,2,0.0
+Random Forest (tuned depth + threshold),TWF,10,1,9,0.1
+Random Forest (tuned depth + threshold),HDF,29,23,6,0.7931034482758621
+Random Forest (tuned depth + threshold),PWF,13,12,1,0.9230769230769231
+Random Forest (tuned depth + threshold),OSF,16,13,3,0.8125
+Random Forest (tuned depth + threshold),RNF,0,0,0,
+Random Forest (tuned depth + threshold),Stochastic only,9,0,9,0.0
+Random Forest (tuned depth + threshold),Mechanical modes,57,47,10,0.8245614035087719
+Random Forest (tuned depth + threshold),Multiple flags,2,2,0,1.0
+Random Forest (tuned depth + threshold),No recorded mode,2,0,2,0.0
+Original / Decision Tree,TWF,10,1,9,0.1
+Original / Decision Tree,HDF,29,22,7,0.7586206896551724
+Original / Decision Tree,PWF,13,10,3,0.7692307692307693
+Original / Decision Tree,OSF,16,10,6,0.625
+Original / Decision Tree,RNF,0,0,0,
+Original / Decision Tree,Stochastic only,9,0,9,0.0
+Original / Decision Tree,Mechanical modes,57,41,16,0.7192982456140351
+Original / Decision Tree,Multiple flags,2,2,0,1.0
+Original / Decision Tree,No recorded mode,2,0,2,0.0
+Original / Random Forest,TWF,10,1,9,0.1
+Original / Random Forest,HDF,29,23,6,0.7931034482758621
+Original / Random Forest,PWF,13,12,1,0.9230769230769231
+Original / Random Forest,OSF,16,13,3,0.8125
+Original / Random Forest,RNF,0,0,0,
+Original / Random Forest,Stochastic only,9,0,9,0.0
+Original / Random Forest,Mechanical modes,57,47,10,0.8245614035087719
+Original / Random Forest,Multiple flags,2,2,0,1.0
+Original / Random Forest,No recorded mode,2,0,2,0.0
+Original / Logistic Regression,TWF,10,0,10,0.0
+Original / Logistic Regression,HDF,29,16,13,0.5517241379310345
+Original / Logistic Regression,PWF,13,9,4,0.6923076923076923
+Original / Logistic Regression,OSF,16,8,8,0.5
+Original / Logistic Regression,RNF,0,0,0,
+Original / Logistic Regression,Stochastic only,9,0,9,0.0
+Original / Logistic Regression,Mechanical modes,57,32,25,0.5614035087719298
+Original / Logistic Regression,Multiple flags,2,1,1,0.5
+Original / Logistic Regression,No recorded mode,2,0,2,0.0
+Physics-informed / Decision Tree,TWF,10,3,7,0.3
+Physics-informed / Decision Tree,HDF,29,26,3,0.896551724137931
+Physics-informed / Decision Tree,PWF,13,13,0,1.0
+Physics-informed / Decision Tree,OSF,16,13,3,0.8125
+Physics-informed / Decision Tree,RNF,0,0,0,
+Physics-informed / Decision Tree,Stochastic only,9,2,7,0.2222222222222222
+Physics-informed / Decision Tree,Mechanical modes,57,51,6,0.8947368421052632
+Physics-informed / Decision Tree,Multiple flags,2,2,0,1.0
+Physics-informed / Decision Tree,No recorded mode,2,0,2,0.0
+Physics-informed / Random Forest,TWF,10,1,9,0.1
+Physics-informed / Random Forest,HDF,29,25,4,0.8620689655172413
+Physics-informed / Random Forest,PWF,13,12,1,0.9230769230769231
+Physics-informed / Random Forest,OSF,16,16,0,1.0
+Physics-informed / Random Forest,RNF,0,0,0,
+Physics-informed / Random Forest,Stochastic only,9,0,9,0.0
+Physics-informed / Random Forest,Mechanical modes,57,52,5,0.9122807017543859
+Physics-informed / Random Forest,Multiple flags,2,2,0,1.0
+Physics-informed / Random Forest,No recorded mode,2,0,2,0.0
+Physics-informed / Logistic Regression,TWF,10,2,8,0.2
+Physics-informed / Logistic Regression,HDF,29,18,11,0.6206896551724138
+Physics-informed / Logistic Regression,PWF,13,10,3,0.7692307692307693
+Physics-informed / Logistic Regression,OSF,16,9,7,0.5625
+Physics-informed / Logistic Regression,RNF,0,0,0,
+Physics-informed / Logistic Regression,Stochastic only,9,1,8,0.1111111111111111
+Physics-informed / Logistic Regression,Mechanical modes,57,36,21,0.631578947368421
+Physics-informed / Logistic Regression,Multiple flags,2,2,0,1.0
+Physics-informed / Logistic Regression,No recorded mode,2,0,2,0.0
